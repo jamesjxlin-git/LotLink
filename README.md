@@ -156,9 +156,3 @@ See [`QUICKSTART.md`](QUICKSTART.md) for the full steps and expected outputs.
 ## Data note
 
 All operational records (customers, vehicles, sales, service orders) are synthetic. The NHTSA recall text is real public data. Benchmark timings come from a synthetic table and are not production measurements.
-
-## Team
-
-Built for CSCI-GA.2433 Database Systems at NYU by **James Lin**, **Emily Wang** and **Himanjal Sharma**. All three of us worked together on every component.
-
-James led most of the development: the schema and physical design, the SQL, the ML pipeline, and the evaluation and evidence tooling. He also set up the Azure ML workspace and job with the teammate who held the Azure account.
